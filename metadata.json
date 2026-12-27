@@ -1,0 +1,6 @@
+{
+  "name": "Meridian",
+  "description": "Global Merchant of Record payment infrastructure for high-end digital merchants. Accept global payments, manage subscriptions, and automate tax compliance with a single integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
